@@ -1,0 +1,1 @@
+### This repository contains the PID controller for the CANSAT's servo motor. It needs to be merged with the firmware that communicates with the servo motor.
